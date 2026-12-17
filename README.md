@@ -1,4 +1,4 @@
-# PUBG Player Behavior Pipeline & G-BTI Persona Engine
+# Large-Scale Telemetry Ingestion & Behavioral Segmentation Pipeline
 
 > **API Data Ingestion (170K+ Matches) · DBSCAN + RBF-SVM · Mann-Whitney U Validation · Behavioral Analytics**  
 > **ToBig's 22nd Conference Project**
@@ -7,7 +7,7 @@
 
 ## 1. Overview
 
-단순 스코어·킬/데스 랭킹을 넘어, **17만 건의 매치 로그와 96명 유저의 50개 행동 변수**를 API로 수집하여 유저의 비매너 여부 및 플레이 성향을 정량화하고 **32개 페르소나(16 대분류) 기반 '겜BTI(G-BTI)' 서비스 프로토타입**을 구현했습니다.
+단순 스코어·킬/데스 지표를 넘어, **17만 건의 매치 텔레메트리와 96명 유저의 50개 행동 변수**를 API로 수집·정제하여 비매너 여부 및 플레이 성향을 정량화하고, **32개 행동 세그먼트(16 대분류) 기반 유저 성향 분류 엔진(G-BTI) 프로토타입**을 구현했습니다.
 
 ---
 
